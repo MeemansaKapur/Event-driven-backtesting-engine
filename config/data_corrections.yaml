@@ -1,0 +1,62 @@
+# Corrections to the free data source, applied by scripts/clean_data.py.
+# Each one was found by the data-quality scan (one-day adjusted moves > 30% with no
+# corporate action on record) and checked against news/exchange sources. The raw download
+# (data/raw/) is never edited; the cleaned files are rebuilt from it.
+#
+# Types:
+#   rescale_before : divide prices (and adj_close) before `date` by `factor`, multiply volume.
+#                    For a split the source recorded but did not apply to all of its history.
+#   spinoff        : a demerger. Holders get value in new shares; we model it as cash paid on the
+#                    ex-date equal to (previous close - ex-date open), the price the exchange's
+#                    special pre-open session discovered, and back-adjust adj_close like a dividend.
+#   drop_before    : the source history before `date` is internally inconsistent; drop it.
+
+corrections:
+  - symbol: TRENT
+    type: rescale_before
+    date: 2026-01-01
+    factor: 1.5
+    reason: >
+      1:2 bonus, ex/record date 4 Jun 2026 (Yahoo records ratio 1.5 on that date, correctly), but
+      Yahoo's history before 1 Jan 2026 is not adjusted for it, so as-traded prices rebuilt from it
+      are 1.5x too high before 2026 and show a false -33% day on 1 Jan 2026. Real price early Jan
+      2026 was ~Rs 4,000-4,400, matching the series from 1 Jan on.
+    sources:
+      - https://www.kotakneo.com/news/market-news/trent-bonus-issue-4-june-record-date-3-june-last-day-buy-shares/
+      - https://www.businesstoday.in/markets/stocks/story/trent-shares-fall-in-two-days-q3-revenue-growth-falls-below-expectations-509788-2026-01-07
+
+  - symbol: VEDL
+    type: spinoff
+    date: 2026-04-30
+    reason: >
+      Demerger into separately listed businesses; record date 1 May 2026, ex-date 30 Apr 2026.
+      Yahoo shows it as a -65% price fall with no adjustment. Value per share credited to holders
+      = 29 Apr close - 30 Apr open.
+    sources:
+      - https://support.zerodha.com/category/console/corporate-actions/ca-others/articles/vedanta-demergers
+      - https://businesstoday.in/markets/stocks/story/vedanta-demerger-last-day-to-buy-consolidated-stock-fair-value-when-new-shares-will-list-527790-2026-04-28
+
+  - symbol: ADANIENT
+    type: drop_before
+    date: 2015-06-04
+    reason: >
+      Demerger of ports, power and transmission businesses (record date 4 Jun 2015, price adjusted
+      3 Jun). Yahoo's bars around it are inconsistent (3 Jun opening print 312 vs close 59.8; only
+      part of the drop adjusted), so history before 4 Jun 2015 is dropped. ADANIENT joins the
+      universe once it has enough post-demerger history.
+    sources:
+      - https://www.business-standard.com/article/pti-stories/adani-enterprises-shares-fall-on-demerger-115060300960_1.html
+
+# Large one-day moves the scan also flags, reviewed and judged real (consistent with known news),
+# so left as they are. Listed so the review is visible, not implied.
+reviewed_real_moves:
+  - {symbol: YESBANK, dates: [2019-10-03, 2020-03-06, 2020-03-09, 2020-03-11, 2020-03-16, 2020-03-17],
+     event: "liquidity scare; RBI moratorium and reconstruction scheme, March 2020"}
+  - {symbol: PNB, dates: [2017-10-25], event: "government PSU-bank recapitalisation announcement"}
+  - {symbol: CANBK, dates: [2017-10-25], event: "same"}
+  - {symbol: BANKBARODA, dates: [2017-10-25], event: "same"}
+  - {symbol: INDUSINDBK, dates: [2020-03-26], event: "rebound after the March 2020 crash"}
+  - {symbol: IDEA, dates: [2019-11-19, 2020-02-19, 2020-03-13, 2020-03-18], event: "AGR dues saga"}
+  - {symbol: ZEEL, dates: [2021-09-14, 2021-09-22, 2024-01-23], event: "Invesco/Sony merger news; Sony deal terminated"}
+  - {symbol: SAMMAANCAP, dates: [2019-09-30, 2020-03-19, 2020-06-19],
+     event: "Indiabulls Housing governance allegations; Covid crash and rebound"}

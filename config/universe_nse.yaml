@@ -1,0 +1,143 @@
+# NSE large-cap research universe (Yahoo Finance tickers, ".NS" suffix added by the fetch script).
+#
+# Survivorship-bias note
+# ----------------------
+# Yahoo Finance removes symbols once they are delisted, so a free data source cannot give a
+# fully point-in-time NIFTY 100 universe. We reduce (not remove) the bias by:
+#   1. including former NIFTY 50 / NIFTY 100 members that are still listed, including large
+#      losers (YESBANK, ZEEL, VEDL, IDEA, SAMMAANCAP (ex-Indiabulls Housing), ...);
+#   2. attempting known delisted / merged names and recording which ones the source no longer
+#      serves (see data/fetch_log.json and the report's "Data caveats" section);
+#   3. building the tradable universe per date from bars that exist on that date.
+# The remaining bias inflates results; this is stated in every report.
+
+current_large_caps:
+  - RELIANCE
+  - TCS
+  - HDFCBANK
+  - ICICIBANK
+  - INFY
+  - BHARTIARTL
+  - ITC
+  - SBIN
+  - LT
+  - HINDUNILVR
+  - KOTAKBANK
+  - AXISBANK
+  - BAJFINANCE
+  - ASIANPAINT
+  - MARUTI
+  - SUNPHARMA
+  - TITAN
+  - ULTRACEMCO
+  - NESTLEIND
+  - WIPRO
+  - HCLTECH
+  - TECHM
+  - POWERGRID
+  - NTPC
+  - ONGC
+  - COALINDIA
+  - TATASTEEL
+  - JSWSTEEL
+  - HINDALCO
+  - GRASIM
+  - ADANIENT
+  - ADANIPORTS
+  - BAJAJFINSV
+  - BAJAJ-AUTO
+  - HEROMOTOCO
+  - EICHERMOT
+  - M&M
+  - DRREDDY
+  - CIPLA
+  - DIVISLAB
+  - APOLLOHOSP
+  - BRITANNIA
+  - TATACONSUM
+  - INDUSINDBK
+  - SBILIFE
+  - HDFCLIFE
+  - SHRIRAMFIN
+  - TRENT
+  - BEL
+  - ADANIGREEN
+  - ADANIPOWER
+  - AMBUJACEM
+  - BANKBARODA
+  - BOSCHLTD
+  - CANBK
+  - CHOLAFIN
+  - COLPAL
+  - DABUR
+  - DLF
+  - GODREJCP
+  - HAVELLS
+  - HAL
+  - ICICIGI
+  - ICICIPRULI
+  - INDIGO
+  - IRCTC
+  - JINDALSTEL
+  - LICI
+  - MARICO
+  - MOTHERSON
+  - NAUKRI
+  - PIDILITIND
+  - PNB
+  - RECLTD
+  - PFC
+  - SBICARD
+  - SHREECEM
+  - SIEMENS
+  - SRF
+  - TATAPOWER
+  - TORNTPHARM
+  - TVSMOTOR
+  - UNITDSPR
+  - VBL
+  - ZYDUSLIFE
+  - ABB
+  - BAJAJHLDNG
+  - JIOFIN
+  - ETERNAL
+  - DMART
+  - IRFC
+  - CGPOWER
+  - GAIL
+  - IOC
+  - BPCL
+
+former_members_still_listed:
+  - YESBANK
+  - ZEEL
+  - VEDL
+  - UPL
+  - LUPIN
+  - AUROPHARMA
+  - BHEL
+  - IDEA
+  - ACC
+  - SAMMAANCAP
+  - INDUSTOWER
+  - BIOCON
+  - PEL
+  - LICHSGFIN
+  - NMDC
+  - SAIL
+  - TATACHEM
+  - IDFCFIRSTB
+
+# Names that left the market (merger / demerger / delisting). We try them so the gap is measured,
+# not assumed. Yahoo is expected to return nothing for most of them.
+known_delisted_attempts:
+  - HDFC          # merged into HDFCBANK, July 2023
+  - TATAMOTORS    # demerged into TMPV / TMCV, 2025
+  - DHFL          # insolvency, delisted 2021
+  - INFRATEL      # merged into INDUSTOWER, 2020
+  - MINDTREE      # merged into LTIM, 2022
+  - TATAMTRDVR    # DVR shares cancelled, 2024
+  - IBULHSGFIN    # renamed SAMMAANCAP
+  - CAIRN         # merged into VEDL, 2017
+
+benchmark: "^NSEI"   # NIFTY 50 price index (not total return: dividends excluded)

@@ -1,0 +1,701 @@
+{
+  "requested": [
+    "RELIANCE",
+    "TCS",
+    "HDFCBANK",
+    "ICICIBANK",
+    "INFY",
+    "BHARTIARTL",
+    "ITC",
+    "SBIN",
+    "LT",
+    "HINDUNILVR",
+    "KOTAKBANK",
+    "AXISBANK",
+    "BAJFINANCE",
+    "ASIANPAINT",
+    "MARUTI",
+    "SUNPHARMA",
+    "TITAN",
+    "ULTRACEMCO",
+    "NESTLEIND",
+    "WIPRO",
+    "HCLTECH",
+    "TECHM",
+    "POWERGRID",
+    "NTPC",
+    "ONGC",
+    "COALINDIA",
+    "TATASTEEL",
+    "JSWSTEEL",
+    "HINDALCO",
+    "GRASIM",
+    "ADANIENT",
+    "ADANIPORTS",
+    "BAJAJFINSV",
+    "BAJAJ-AUTO",
+    "HEROMOTOCO",
+    "EICHERMOT",
+    "M&M",
+    "DRREDDY",
+    "CIPLA",
+    "DIVISLAB",
+    "APOLLOHOSP",
+    "BRITANNIA",
+    "TATACONSUM",
+    "INDUSINDBK",
+    "SBILIFE",
+    "HDFCLIFE",
+    "SHRIRAMFIN",
+    "TRENT",
+    "BEL",
+    "ADANIGREEN",
+    "ADANIPOWER",
+    "AMBUJACEM",
+    "BANKBARODA",
+    "BOSCHLTD",
+    "CANBK",
+    "CHOLAFIN",
+    "COLPAL",
+    "DABUR",
+    "DLF",
+    "GODREJCP",
+    "HAVELLS",
+    "HAL",
+    "ICICIGI",
+    "ICICIPRULI",
+    "INDIGO",
+    "IRCTC",
+    "JINDALSTEL",
+    "LICI",
+    "MARICO",
+    "MOTHERSON",
+    "NAUKRI",
+    "PIDILITIND",
+    "PNB",
+    "RECLTD",
+    "PFC",
+    "SBICARD",
+    "SHREECEM",
+    "SIEMENS",
+    "SRF",
+    "TATAPOWER",
+    "TORNTPHARM",
+    "TVSMOTOR",
+    "UNITDSPR",
+    "VBL",
+    "ZYDUSLIFE",
+    "ABB",
+    "BAJAJHLDNG",
+    "JIOFIN",
+    "ETERNAL",
+    "DMART",
+    "IRFC",
+    "CGPOWER",
+    "GAIL",
+    "IOC",
+    "BPCL",
+    "YESBANK",
+    "ZEEL",
+    "VEDL",
+    "UPL",
+    "LUPIN",
+    "AUROPHARMA",
+    "BHEL",
+    "IDEA",
+    "ACC",
+    "SAMMAANCAP",
+    "INDUSTOWER",
+    "BIOCON",
+    "PEL",
+    "LICHSGFIN",
+    "NMDC",
+    "SAIL",
+    "TATACHEM",
+    "IDFCFIRSTB",
+    "HDFC",
+    "TATAMOTORS",
+    "DHFL",
+    "INFRATEL",
+    "MINDTREE",
+    "TATAMTRDVR",
+    "IBULHSGFIN",
+    "CAIRN"
+  ],
+  "ok": {
+    "RELIANCE": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TCS": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "HDFCBANK": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ICICIBANK": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "INFY": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BHARTIARTL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ITC": {
+      "rows": 3433,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SBIN": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "LT": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "HINDUNILVR": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "KOTAKBANK": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "AXISBANK": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BAJFINANCE": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ASIANPAINT": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "MARUTI": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SUNPHARMA": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TITAN": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ULTRACEMCO": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "NESTLEIND": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "WIPRO": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "HCLTECH": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TECHM": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "POWERGRID": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "NTPC": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ONGC": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "COALINDIA": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TATASTEEL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "JSWSTEEL": {
+      "rows": 3426,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "HINDALCO": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "GRASIM": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ADANIENT": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ADANIPORTS": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BAJAJFINSV": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BAJAJ-AUTO": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "HEROMOTOCO": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "EICHERMOT": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "M&M": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "DRREDDY": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "CIPLA": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "DIVISLAB": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "APOLLOHOSP": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BRITANNIA": {
+      "rows": 3426,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TATACONSUM": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "INDUSINDBK": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SBILIFE": {
+      "rows": 2264,
+      "first": "2017-10-03",
+      "last": "2026-12-04"
+    },
+    "HDFCLIFE": {
+      "rows": 2232,
+      "first": "2017-11-17",
+      "last": "2026-12-04"
+    },
+    "SHRIRAMFIN": {
+      "rows": 3427,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TRENT": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BEL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ADANIGREEN": {
+      "rows": 2088,
+      "first": "2018-06-18",
+      "last": "2026-12-04"
+    },
+    "ADANIPOWER": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "AMBUJACEM": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BANKBARODA": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BOSCHLTD": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "CANBK": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "CHOLAFIN": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "COLPAL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "DABUR": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "DLF": {
+      "rows": 3425,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "GODREJCP": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "HAVELLS": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "HAL": {
+      "rows": 2142,
+      "first": "2018-04-02",
+      "last": "2026-12-04"
+    },
+    "ICICIGI": {
+      "rows": 2267,
+      "first": "2017-09-27",
+      "last": "2026-12-04"
+    },
+    "ICICIPRULI": {
+      "rows": 96,
+      "first": "2026-07-17",
+      "last": "2026-12-04"
+    },
+    "INDIGO": {
+      "rows": 2730,
+      "first": "2015-11-10",
+      "last": "2026-12-04"
+    },
+    "IRCTC": {
+      "rows": 1767,
+      "first": "2019-10-14",
+      "last": "2026-12-04"
+    },
+    "JINDALSTEL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "LICI": {
+      "rows": 1123,
+      "first": "2022-05-17",
+      "last": "2026-12-04"
+    },
+    "MARICO": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "MOTHERSON": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "NAUKRI": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "PIDILITIND": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "PNB": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "RECLTD": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "PFC": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SBICARD": {
+      "rows": 1662,
+      "first": "2020-03-16",
+      "last": "2026-12-04"
+    },
+    "SHREECEM": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SIEMENS": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SRF": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TATAPOWER": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TORNTPHARM": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TVSMOTOR": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "UNITDSPR": {
+      "rows": 3428,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "VBL": {
+      "rows": 2488,
+      "first": "2016-11-08",
+      "last": "2026-12-04"
+    },
+    "ZYDUSLIFE": {
+      "rows": 3425,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ABB": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BAJAJHLDNG": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "JIOFIN": {
+      "rows": 809,
+      "first": "2023-08-21",
+      "last": "2026-12-04"
+    },
+    "ETERNAL": {
+      "rows": 1322,
+      "first": "2021-07-23",
+      "last": "2026-12-04"
+    },
+    "DMART": {
+      "rows": 2397,
+      "first": "2017-03-21",
+      "last": "2026-12-04"
+    },
+    "IRFC": {
+      "rows": 1442,
+      "first": "2021-01-29",
+      "last": "2026-12-04"
+    },
+    "CGPOWER": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "GAIL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "IOC": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BPCL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "YESBANK": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ZEEL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "VEDL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "UPL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "LUPIN": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "AUROPHARMA": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BHEL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "IDEA": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "ACC": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SAMMAANCAP": {
+      "rows": 3292,
+      "first": "2013-07-23",
+      "last": "2026-12-04"
+    },
+    "INDUSTOWER": {
+      "rows": 3431,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "BIOCON": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "LICHSGFIN": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "NMDC": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "SAIL": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "TATACHEM": {
+      "rows": 3432,
+      "first": "2013-01-01",
+      "last": "2026-12-04"
+    },
+    "IDFCFIRSTB": {
+      "rows": 2726,
+      "first": "2015-11-06",
+      "last": "2026-12-04"
+    }
+  },
+  "missing": [
+    "PEL",
+    "HDFC",
+    "TATAMOTORS",
+    "DHFL",
+    "INFRATEL",
+    "MINDTREE",
+    "TATAMTRDVR",
+    "IBULHSGFIN",
+    "CAIRN"
+  ],
+  "fetched_at": "2026-12-07T00:08:52",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "rows_total": 358845
+}

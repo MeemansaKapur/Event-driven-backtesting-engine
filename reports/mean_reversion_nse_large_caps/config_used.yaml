@@ -1,0 +1,56 @@
+name: mean_reversion_nse_large_caps
+description: 'Short-term mean reversion on ~110 NSE large caps: buy when the price
+  is 2 standard deviations below its 20-day mean AND 20-day volatility is below 1-year
+  volatility (calm regime); exit on reversion to the mean, after 20 bars, or on a
+  10% stop. Up to 10 names at 10% each.
+
+  '
+data:
+  bars: data/bars.parquet
+  corporate_actions: data/corporate_actions.parquet
+  benchmark: data/benchmark.parquet
+  warmup_start: 2013-01-01
+  symbols: null
+periods:
+  in_sample:
+  - 2015-01-01
+  - 2021-12-31
+  out_of_sample:
+  - 2022-01-01
+  - 2026-12-04
+  full:
+  - 2015-01-01
+  - 2026-12-04
+strategy:
+  class: MeanReversion
+  params:
+    lookback: 20
+    entry_z: -2.0
+    exit_z: 0.0
+    vol_short: 20
+    vol_long: 252
+    max_positions: 10
+    max_hold: 20
+    stop_loss: 0.1
+portfolio:
+  initial_cash: 10000000
+  fractional_shares: false
+  min_trade_weight: 0.0
+sizer:
+  model: target_weight
+risk:
+  max_position_weight: 0.15
+  max_gross_exposure: 1.0
+  allow_short: false
+execution:
+  fill_rule: next_open
+  slippage:
+    model: volume_impact
+    base_bps: 3
+    impact_coeff_bps: 50
+    max_participation: 0.05
+costs:
+  file: config/costs_india_equity.yaml
+  profile: delivery
+metrics:
+  risk_free_rate: 0.0

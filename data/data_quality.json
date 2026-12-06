@@ -1,0 +1,144 @@
+{
+  "corrections_applied": [
+    {
+      "symbol": "TRENT",
+      "type": "rescale_before",
+      "date": "2026-01-01",
+      "factor": 1.5,
+      "reason": "1:2 bonus, ex/record date 4 Jun 2026 (Yahoo records ratio 1.5 on that date, correctly), but Yahoo's history before 1 Jan 2026 is not adjusted for it, so as-traded prices rebuilt from it are 1.5x too high before 2026 and show a false -33% day on 1 Jan 2026. Real price early Jan 2026 was ~Rs 4,000-4,400, matching the series from 1 Jan on.\n",
+      "sources": [
+        "https://www.kotakneo.com/news/market-news/trent-bonus-issue-4-june-record-date-3-june-last-day-buy-shares/",
+        "https://www.businesstoday.in/markets/stocks/story/trent-shares-fall-in-two-days-q3-revenue-growth-falls-below-expectations-509788-2026-01-07"
+      ],
+      "rows_changed": 3205
+    },
+    {
+      "symbol": "VEDL",
+      "type": "spinoff",
+      "date": "2026-04-30",
+      "reason": "Demerger into separately listed businesses; record date 1 May 2026, ex-date 30 Apr 2026. Yahoo shows it as a -65% price fall with no adjustment. Value per share credited to holders = 29 Apr close - 30 Apr open.\n",
+      "sources": [
+        "https://support.zerodha.com/category/console/corporate-actions/ca-others/articles/vedanta-demergers",
+        "https://businesstoday.in/markets/stocks/story/vedanta-demerger-last-day-to-buy-consolidated-stock-fair-value-when-new-shares-will-list-527790-2026-04-28"
+      ],
+      "value_per_share": 484.1,
+      "prev_close": 773.5999755859375,
+      "ex_open": 289.5,
+      "adj_factor": 0.3742244171876142
+    },
+    {
+      "symbol": "ADANIENT",
+      "type": "drop_before",
+      "date": "2015-06-04",
+      "reason": "Demerger of ports, power and transmission businesses (record date 4 Jun 2015, price adjusted 3 Jun). Yahoo's bars around it are inconsistent (3 Jun opening print 312 vs close 59.8; only part of the drop adjusted), so history before 4 Jun 2015 is dropped. ADANIENT joins the universe once it has enough post-demerger history.\n",
+      "sources": [
+        "https://www.business-standard.com/article/pti-stories/adani-enterprises-shares-fall-on-demerger-115060300960_1.html"
+      ],
+      "rows_dropped": 593
+    }
+  ],
+  "large_moves_reviewed_as_real": [
+    {
+      "symbol": "BANKBARODA",
+      "date": "2017-10-25",
+      "adj_return": 0.3144
+    },
+    {
+      "symbol": "CANBK",
+      "date": "2017-10-25",
+      "adj_return": 0.3873
+    },
+    {
+      "symbol": "IDEA",
+      "date": "2019-11-19",
+      "adj_return": 0.3596
+    },
+    {
+      "symbol": "IDEA",
+      "date": "2020-02-19",
+      "adj_return": 0.4
+    },
+    {
+      "symbol": "IDEA",
+      "date": "2020-03-13",
+      "adj_return": 0.3333
+    },
+    {
+      "symbol": "IDEA",
+      "date": "2020-03-18",
+      "adj_return": -0.3505
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "date": "2020-03-26",
+      "adj_return": 0.4467
+    },
+    {
+      "symbol": "PNB",
+      "date": "2017-10-25",
+      "adj_return": 0.462
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "date": "2019-09-30",
+      "adj_return": -0.344
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "date": "2020-03-19",
+      "adj_return": -0.3374
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "date": "2020-06-19",
+      "adj_return": 0.311
+    },
+    {
+      "symbol": "YESBANK",
+      "date": "2019-10-03",
+      "adj_return": 0.3281
+    },
+    {
+      "symbol": "YESBANK",
+      "date": "2020-03-06",
+      "adj_return": -0.5611
+    },
+    {
+      "symbol": "YESBANK",
+      "date": "2020-03-09",
+      "adj_return": 0.3158
+    },
+    {
+      "symbol": "YESBANK",
+      "date": "2020-03-11",
+      "adj_return": 0.3553
+    },
+    {
+      "symbol": "YESBANK",
+      "date": "2020-03-16",
+      "adj_return": 0.4521
+    },
+    {
+      "symbol": "YESBANK",
+      "date": "2020-03-17",
+      "adj_return": 0.5809
+    },
+    {
+      "symbol": "ZEEL",
+      "date": "2021-09-14",
+      "adj_return": 0.3998
+    },
+    {
+      "symbol": "ZEEL",
+      "date": "2021-09-22",
+      "adj_return": 0.3172
+    },
+    {
+      "symbol": "ZEEL",
+      "date": "2024-01-23",
+      "adj_return": -0.3364
+    }
+  ],
+  "large_moves_unreviewed": [],
+  "raw_flags_before_corrections": 23
+}

@@ -1,0 +1,51 @@
+# Indian equity transaction costs (NSE, cash segment).
+#
+# All rates are FRACTIONS of traded value: 0.001 = 0.1 %.
+#
+# Source: Zerodha charges page, https://zerodha.com/charges/ (read 2026-12-07). Figures quoted
+# there: delivery brokerage "Zero Brokerage"; intraday "0.03% or Rs. 20/executed order whichever
+# is lower"; STT delivery "0.1% on buy & sell", intraday "0.025% on the sell side"; transaction
+# charges "NSE: 0.00307%"; SEBI "₹10 / crore"; stamp delivery "0.015% or ₹1500 / crore on buy
+# side", intraday "0.003% or ₹300 / crore on buy side"; GST "18% on (brokerage + SEBI charges +
+# transaction charges)"; IPFT "₹0.01 per crore + GST"; DP "₹15.34 per scrip (₹3.5 CDSL fee +
+# ₹9.5 Zerodha fee + ₹2.34 GST) ... when stocks are sold, irrespective of quantity".
+#
+# Cross-check to do before relying on these: NSE circular NSE/FA/73061 (27 Feb 2026, revision of
+# transaction charges and IPFT contribution, effective 1 Mar 2026). It could not be downloaded
+# when these rates were set, so the NSE rate above is the broker-published one.
+#
+# Simplifications (documented, not hidden):
+#   * STT and stamp duty are not rounded to the rupee as on a real contract note.
+#   * Costs are applied at today's rates to the whole history. Historical rates differed (NSE
+#     transaction charges have been revised several times, and stamp duty was set by each
+#     state before the uniform rate of July 2020), so early years are approximate.
+#   * The DP charge is per scrip per day. The engine makes at most one fill per symbol per day,
+#     so charging it once per sell fill is exact.
+
+checked_on: 2026-12-07
+source: "https://zerodha.com/charges/"
+
+profiles:
+  delivery:            # CNC / overnight holdings: what all bundled strategies use
+    brokerage_rate: 0.0
+    brokerage_cap: null
+    stt_buy_rate: 0.001          # 0.1 %
+    stt_sell_rate: 0.001         # 0.1 %
+    exchange_rate: 0.0000307     # 0.00307 %
+    sebi_rate: 0.000001          # ₹10 / crore
+    ipft_rate: 0.000000001       # ₹0.01 / crore
+    stamp_buy_rate: 0.00015      # 0.015 %
+    gst_rate: 0.18
+    dp_charge_sell: 15.34        # ₹ per scrip per sell day, GST included
+
+  intraday:            # MIS: same-day square-off
+    brokerage_rate: 0.0003       # 0.03 %
+    brokerage_cap: 20.0          # or ₹20 per executed order, whichever is lower
+    stt_buy_rate: 0.0
+    stt_sell_rate: 0.00025       # 0.025 % on sell
+    exchange_rate: 0.0000307
+    sebi_rate: 0.000001
+    ipft_rate: 0.000000001
+    stamp_buy_rate: 0.00003      # 0.003 %
+    gst_rate: 0.18
+    dp_charge_sell: 0.0

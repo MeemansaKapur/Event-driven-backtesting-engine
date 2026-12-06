@@ -1,0 +1,51 @@
+name: momentum_nse_large_caps
+description: 'Cross-sectional 12-1 momentum on ~110 NSE large caps: each month rank
+  stocks by their return from 12 months ago to 1 month ago, hold the top 10 equally
+  weighted, rebalance on the first trading day of the month.
+
+  '
+data:
+  bars: data/bars.parquet
+  corporate_actions: data/corporate_actions.parquet
+  benchmark: data/benchmark.parquet
+  warmup_start: 2013-01-01
+  symbols: null
+periods:
+  in_sample:
+  - 2015-01-01
+  - 2021-12-31
+  out_of_sample:
+  - 2022-01-01
+  - 2026-12-04
+  full:
+  - 2015-01-01
+  - 2026-12-04
+strategy:
+  class: CrossSectionalMomentum
+  params:
+    lookback: 252
+    skip: 21
+    top_n: 10
+    gross_exposure: 0.98
+portfolio:
+  initial_cash: 10000000
+  fractional_shares: false
+  min_trade_weight: 0.01
+sizer:
+  model: target_weight
+risk:
+  max_position_weight: 0.15
+  max_gross_exposure: 1.0
+  allow_short: false
+execution:
+  fill_rule: next_open
+  slippage:
+    model: volume_impact
+    base_bps: 3
+    impact_coeff_bps: 50
+    max_participation: 0.05
+costs:
+  file: config/costs_india_equity.yaml
+  profile: delivery
+metrics:
+  risk_free_rate: 0.0

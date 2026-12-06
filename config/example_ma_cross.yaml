@@ -1,0 +1,36 @@
+name: ma_cross_reliance
+description: >
+  50/200-day moving-average crossover on RELIANCE: long when the 50-day average of the total-return
+  price is above the 200-day, flat otherwise. The simplest strategy; also the one used to cross-check
+  the event-driven engine against the vectorised reference engine.
+
+data:
+  bars: data/bars.parquet
+  corporate_actions: data/corporate_actions.parquet
+  benchmark: data/benchmark.parquet
+  warmup_start: 2013-01-01        # history available to signals before trading starts
+  symbols: [RELIANCE]
+
+periods:
+  in_sample:     [2015-01-01, 2021-12-31]
+  out_of_sample: [2022-01-01, 2026-12-04]
+  full:          [2015-01-01, 2026-12-04]
+
+strategy:
+  class: MovingAverageCross
+  params: {symbol: RELIANCE, fast: 50, slow: 200}
+
+portfolio:
+  initial_cash: 1000000           # ₹10 lakh
+  fractional_shares: false
+  min_trade_weight: 0.0
+
+sizer: {model: target_weight}
+risk: {max_position_weight: 1.0, max_gross_exposure: 1.0, allow_short: false}
+
+execution:
+  fill_rule: next_open
+  slippage: {model: fixed_bps, bps: 5}
+
+costs: {file: config/costs_india_equity.yaml, profile: delivery}
+metrics: {risk_free_rate: 0.0}
